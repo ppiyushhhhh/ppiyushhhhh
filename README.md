@@ -24,4 +24,4 @@ As an IT Office Assistant at Runtime Solutions, I focus on managing IT service o
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 ## 📜 Certifications
 
-[![AWS Certified Cloud Practitioner](https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a644-882ab8f61ebd/image.png)](https://www.credly.com/users/piyush-prasad)
+https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/203724665
