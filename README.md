@@ -24,4 +24,4 @@ As an IT Office Assistant at Runtime Solutions, I focus on managing IT service o
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 ## 📜 Certifications
 
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="d2d4f1ec-a461-41b1-ad9e-42d592796f05" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+[<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="d2d4f1ec-a461-41b1-ad9e-42d592796f05" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>](https://images.credly.com/size/220x220/images/b3885091-25bc-42d0-8989-34cca82f3056/blob)
